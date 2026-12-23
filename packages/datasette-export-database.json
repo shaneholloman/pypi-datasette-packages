@@ -47,7 +47,7 @@
     "yanked": false,
     "yanked_reason": null
   },
-  "last_serial": 38391127,
+  "last_serial": 45561496,
   "ownership": {
     "organization": null,
     "roles": [
@@ -390,6 +390,54 @@
         "upload_time": "2026-06-25T17:22:41",
         "upload_time_iso_8601": "2026-06-25T17:22:41.326129Z",
         "url": "https://files.pythonhosted.org/packages/73/9d/65f148bb60966024dd86ac04a34b56fb7004bfcf8b77f4132845b95d0e3e/datasette_export_database-0.3a2.tar.gz",
+        "yanked": false,
+        "yanked_reason": null
+      }
+    ],
+    "0.3a3": [
+      {
+        "comment_text": null,
+        "core-metadata": {
+          "sha256": "223aa901a7d21b416e7d3fece036711d61bc8e13a69295159d50804be5f50996"
+        },
+        "digests": {
+          "blake2b_256": "3964f9dd8efe034797b646c73e2cc2c513554b7039a1a523431decc90c91e0bf",
+          "md5": "eb9ed3d31a48b6ac4655034170a6cd96",
+          "sha256": "371c5dca8834dce9fdc24d7e4282f60397cfc1b0c66b046f66fb2b9657ca50f2"
+        },
+        "downloads": -1,
+        "filename": "datasette_export_database-0.3a3-py3-none-any.whl",
+        "has_sig": false,
+        "md5_digest": "eb9ed3d31a48b6ac4655034170a6cd96",
+        "packagetype": "bdist_wheel",
+        "python_version": "py3",
+        "requires_python": ">=3.10",
+        "size": 8531,
+        "upload_time": "2026-12-22T23:58:25",
+        "upload_time_iso_8601": "2026-12-22T23:58:25.988486Z",
+        "url": "https://files.pythonhosted.org/packages/39/64/f9dd8efe034797b646c73e2cc2c513554b7039a1a523431decc90c91e0bf/datasette_export_database-0.3a3-py3-none-any.whl",
+        "yanked": false,
+        "yanked_reason": null
+      },
+      {
+        "comment_text": null,
+        "core-metadata": false,
+        "digests": {
+          "blake2b_256": "cad618dc702e22b05d401b882321a8fb369c3509f31903b6871164c78e949241",
+          "md5": "fc31fc050e4be3b9df7da226d6c6d3a4",
+          "sha256": "8fd53b0c722c3fcdc83462cd97b0fbf48cd30d3bca5addf7ca5dd076fca7c39e"
+        },
+        "downloads": -1,
+        "filename": "datasette_export_database-0.3a3.tar.gz",
+        "has_sig": false,
+        "md5_digest": "fc31fc050e4be3b9df7da226d6c6d3a4",
+        "packagetype": "sdist",
+        "python_version": "source",
+        "requires_python": ">=3.10",
+        "size": 10070,
+        "upload_time": "2026-12-22T23:58:26",
+        "upload_time_iso_8601": "2026-12-22T23:58:26.968058Z",
+        "url": "https://files.pythonhosted.org/packages/ca/d6/18dc702e22b05d401b882321a8fb369c3509f31903b6871164c78e949241/datasette_export_database-0.3a3.tar.gz",
         "yanked": false,
         "yanked_reason": null
       }
